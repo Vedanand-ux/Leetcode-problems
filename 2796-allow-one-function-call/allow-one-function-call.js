@@ -9,8 +9,6 @@ var once = function(fn) {
         if(called == true) return undefined;
         called = true;
         return fn(...args)
-        
-        
     }
 };
 
